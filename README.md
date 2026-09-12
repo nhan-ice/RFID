@@ -217,29 +217,8 @@ Các kết quả cho thấy hệ thống đọc UID nhanh hơn yêu cầu thiế
 - Thiết kế PCB chuyên dụng để giảm kích thước và tăng độ ổn định.
 - Phát triển ứng dụng di động để theo dõi lịch sử và quản lý từ xa.
 
-## 16. Mã nguồn và cấu trúc đề xuất
-
-Một cấu trúc kho mã nguồn phù hợp có thể tổ chức như sau:
-
-```text
-RFID/
-├── README.md
-├── readme_assets/
-├── src/
-│   └── rfid_attendance.ino
-├── docs/
-└── LICENSE
-```
-
-> Cấu trúc trên chỉ là gợi ý tổ chức mã nguồn cho GitHub, không phải tên tệp bắt buộc của báo cáo.
-
-## 17. Trạng thái dự án
+## 16. Trạng thái dự án
 
 **Hoàn thành mô hình thử nghiệm** - hệ thống đã được thiết kế, lập trình và kiểm thử trên phần cứng ESP32 + RC522, có khả năng ghi nhận chấm công và đồng bộ dữ liệu lên Google Sheets.
 
-## 18. Tài liệu tham khảo
 
-- NXP Semiconductors - MFRC522 Standard Communication.
-- Espressif Systems - ESP32 Technical Reference Manual.
-- Arduino - Thư viện MFRC522.
-- Google Developers - Google Apps Script Web Apps.
